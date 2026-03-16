@@ -119,7 +119,6 @@ def load_known_faces(self):
  def run(self):
         # TODO: open webcam loop, call _process_frame every 3rd frame,
         # call _draw_overlay every frame, show with cv2.imshow
-        raise NotImplementedError("Recognition loop — coming in next phase")
     # TODO: _process_frame()
     # TODO: _draw_overlay()
     # TODO: register_student()
