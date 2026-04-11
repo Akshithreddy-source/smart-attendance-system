@@ -2,7 +2,7 @@
 attendance_ml.py
 Status: IN PROGRESS
 
-ML Pipeline (planned):
+ML Pipeline (planned)::
   1. cv2.VideoCapture(0)       — grab frame from USB webcam
   2. face_locations()          — HOG model detects faces in frame
   3. face_encodings()          — DNN converts face to 128-D vector
